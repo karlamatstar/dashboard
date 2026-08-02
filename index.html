@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#172033" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="description" content="AllStarQA EC2 상태 확인 및 대시보드 접속 페이지" />
+    <title>AllStarQA 대시보드 접속</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="gateway-shell">
+      <section class="gateway-card" aria-labelledby="page-title">
+        <header class="gateway-header">
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span>ALLSTARQA DASHBOARD GATEWAY</p>
+            <h1 id="page-title">대시보드 서버 상태를<br />확인하고 있습니다.</h1>
+          </div>
+          <strong id="status-code" class="status-code" aria-hidden="true">···</strong>
+        </header>
+
+        <p id="lead" class="lead">
+          AWS EC2와 AllStarQA 서비스 준비 상태를 확인하고 있습니다. 잠시만 기다려 주세요.
+        </p>
+
+        <div id="status-panel" class="status-panel is-checking" role="status" aria-live="polite">
+          <span class="status-spinner" aria-hidden="true"></span>
+          <div>
+            <b id="status-title">서버 상태 확인 중</b>
+            <p id="status-detail">AWS 제어 API에서 현재 상태를 확인하고 있습니다.</p>
+          </div>
+        </div>
+
+        <ol class="progress-steps" aria-label="대시보드 연결 단계">
+          <li data-step="check"><span>1</span>상태 확인</li>
+          <li data-step="start"><span>2</span>EC2 시작</li>
+          <li data-step="warm"><span>3</span>서비스 준비</li>
+          <li data-step="connect"><span>4</span>대시보드 연결</li>
+        </ol>
+
+        <div class="notice">
+          <b>이용 안내</b>
+          <p>서버를 시작하면 준비 완료 시점부터 최대 1시간 동안 이용할 수 있습니다. 준비에는 몇 분이 걸릴 수 있으며, 완료되면 AllStarQA 대시보드로 자동 이동합니다.</p>
+        </div>
+
+        <div class="actions">
+          <button id="primary-action" class="button primary" type="button" disabled>
+            서버 상태 확인 중
+            <span aria-hidden="true">→</span>
+          </button>
+          <a class="button secondary" href="https://allstarqa.duckdns.org/">
+            대시보드 직접 접속
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <p class="footnote">이 페이지는 AllStarQA 대시보드 접속을 위한 개인용 서버 진입 화면입니다.</p>
+      </section>
+    </main>
+  </body>
+</html>
