@@ -64,7 +64,7 @@ const copy = {
     heading: "오늘의 서버 시작 횟수를\n모두 사용했습니다.",
     lead: "비용 보호를 위한 한국 날짜 기준 하루 시작 횟수 제한에 도달했습니다.",
     title: "오늘의 시작 횟수 소진",
-    detail: "실행 중인 서버가 있다면 직접 접속할 수 있으며, 새 서버 시작은 다음 날 가능합니다.",
+    detail: "새 서버 시작은 다음 날 다시 이용할 수 있습니다.",
     action: "시작 횟수 소진",
   },
   error: {
@@ -85,6 +85,7 @@ const elements = {
   title: document.querySelector("#status-title"),
   detail: document.querySelector("#status-detail"),
   action: document.querySelector("#primary-action"),
+  direct: document.querySelector("#direct-link"),
   steps: [...document.querySelectorAll(".progress-steps li")],
 };
 
@@ -125,6 +126,7 @@ function setState(state, message) {
   elements.detail.textContent = message || content.detail;
   elements.action.firstChild.textContent = `${content.action} `;
   elements.action.disabled = !["offline", "error", "online"].includes(nextState);
+  elements.direct.hidden = nextState !== "online";
   renderSteps(nextState);
 
   if (nextState === "online") {

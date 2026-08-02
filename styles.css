@@ -29,6 +29,7 @@ body {
 }
 
 button, a { font: inherit; }
+[hidden] { display: none !important; }
 
 h1, p { word-break: keep-all; overflow-wrap: break-word; }
 

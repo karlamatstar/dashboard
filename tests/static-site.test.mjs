@@ -27,5 +27,7 @@ test("EC2 상태 확인과 서버 시작 API를 사용한다", () => {
 test("온라인 상태에서 DuckDNS 대시보드로 이동한다", () => {
   assert.match(script, /state === "online"/);
   assert.match(script, /window\.location\.replace\(DASHBOARD_URL\)/);
+  assert.match(html, /id="direct-link"[^>]*hidden/);
+  assert.match(script, /elements\.direct\.hidden = nextState !== "online"/);
   assert.match(readme, /포트폴리오 사이트에서는 링크하지 않습니다/);
 });
