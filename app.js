@@ -14,10 +14,10 @@ const copy = {
   offline: {
     code: "OFF",
     heading: "AllStarQA 대시보드\n서버가 꺼져 있습니다.",
-    lead: "현재 EC2 인스턴스가 중지되어 있습니다. 아래 버튼으로 서버를 시작할 수 있습니다.",
+    lead: "현재 대시보드 접속 서버가 중지되어 있습니다. 아래 버튼으로 서버를 시작할 수 있습니다.",
     title: "서버 중지 상태",
     detail: "EC2를 시작하면 서비스 준비 상태를 확인한 뒤 대시보드로 자동 이동합니다.",
-    action: "EC2 서버 시작",
+    action: "서버 시작",
   },
   requesting: {
     code: "REQ",

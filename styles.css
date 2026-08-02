@@ -184,8 +184,8 @@ h1 {
   background: #172238;
 }
 
-.notice b { color: var(--sage); font-size: .78rem; }
-.notice p { margin: 9px 0 0; color: #b6c0cf; font-size: .86rem; line-height: 1.7; }
+.notice b { color: var(--sage); font-size: .84rem; }
+.notice p { margin: 9px 0 0; color: #b6c0cf; font-size: .94rem; line-height: 1.7; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 
